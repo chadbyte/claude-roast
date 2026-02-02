@@ -25,16 +25,27 @@ ClaudeRoast gives you real-time feedback on your prompt quality, encouraging you
 
 ## 📦 Installation
 
-### From Claude Code
+### Quick Install (Recommended)
 
 ```bash
-/plugin marketplace add chadbyte/lab
-/plugin install claude-roast
+curl -fsSL https://raw.githubusercontent.com/chadbyte/claude-roast/main/install.sh | bash
+```
+
+Then start Claude Code with the plugin:
+
+```bash
+claude --plugin-dir ~/.claude/plugins/claude-roast
+```
+
+**Tip:** Add an alias to your shell config (`~/.bashrc` or `~/.zshrc`):
+
+```bash
+alias claude='claude --plugin-dir ~/.claude/plugins/claude-roast'
 ```
 
 ### Setup
 
-After installation, add ClaudeRoast to your projects:
+After installation, enable ClaudeRoast scoring:
 
 ```bash
 # For all projects (global)
@@ -44,19 +55,23 @@ After installation, add ClaudeRoast to your projects:
 /claude-roast:setup-local
 ```
 
-### From Source
+### From Marketplace
 
-For contributors or those who want the latest development version:
+If you have a marketplace configured:
 
 ```bash
-# Clone the repository
-git clone https://github.com/chadleeshaw/claude-roast.git
+/plugin marketplace add chadbyte/lab
+/plugin install claude-roast
+```
 
-# Install as plugin
-claude plugin install ./claude-roast
+### Manual Install
 
-# Verify installation
-claude plugin list
+```bash
+# Clone via HTTPS (no SSH key required)
+git clone https://github.com/chadbyte/claude-roast.git ~/.claude/plugins/claude-roast
+
+# Start with plugin
+claude --plugin-dir ~/.claude/plugins/claude-roast
 ```
 
 ## 🚀 Usage
