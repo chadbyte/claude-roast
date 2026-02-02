@@ -1,0 +1,10 @@
+{
+  "name": "claude-roast",
+  "version": "1.1.1",
+  "description": "🧠 Don't let AI rot your brain. Prompt quality feedback for Claude Code.",
+  "author": {
+    "name": "ChadByte"
+  },
+  "license": "MIT",
+  "keywords": ["prompt", "quality", "brain-rot", "productivity"]
+}
